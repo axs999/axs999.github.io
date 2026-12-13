@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{400, 255}",
+  "itemCornerRadius": 12,
+  "banners": [
+    {
+      "url": "https://axs999.github.io/banner-1797121358199.jpg",
+      "title": "",
+      "hideShadow": true,
+      "displayText": false
+    }
+  ]
+}
