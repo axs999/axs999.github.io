@@ -1,16 +1,16 @@
-Origin: 
-Label: 
+Origin: 小牛源
+Label: 小牛源
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 
-Support: https://axs999.github.io/axs999.github.io/
-Icon: https://axs999.github.io/axs999.github.io/CydiaIcon.png
+Description: 小牛源
+Support: https://axs999.github.io/
+Icon: https://axs999.github.io/CydiaIcon.png
 MD5Sum:
- fcfe2064c2e56c24e4f5a9f2c76b30a0  1809 Packages
- 850fa1c435bf39e02fbc1030a1339e6b  1123 Packages.gz
+ fac634a9f7b3b78bf3646117ad64f9ac  803 Packages
+ e1ac617010040c8c7ad2981c2587cfac  616 Packages.gz
 SHA256:
- 20e04dd74126a43979905c954fc92148db856687f98f9d2ec1c5268464b056be  1809 Packages
- 66daf9ed31a75f32744c55eb63f5a12518d2593adfe09c99e1235b3a7a960e54  1123 Packages.gz
+ 5a69d178072a83afaa248f4138613345968db0f21176cb94d4d7e269afc9c90b  803 Packages
+ 484244dd885e4d69a47f520a571f093ad05cd8d2383e1826335619a1cba7b55c  616 Packages.gz
